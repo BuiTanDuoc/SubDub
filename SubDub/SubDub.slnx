@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SubDub.Core/SubDub.Core.csproj" />
+    <Project Path="src/SubDub.Gui/SubDub.Gui.csproj" />
+    <Project Path="src/SubDub/SubDub.csproj" />
+  </Folder>
+</Solution>
